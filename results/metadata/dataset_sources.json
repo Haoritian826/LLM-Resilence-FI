@@ -1,0 +1,32 @@
+{
+  "AI2_ARC": {
+    "files": {
+      "ARC-Challenge/test-00000-of-00001.parquet": "62f03257e737aed263f55c6abf87c7bb0028a44a6bdd2a26eb1279eb42c1d1e9",
+      "ARC-Challenge/train-00000-of-00001.parquet": "e488c1587ffdcfc8443f916c53488a95cd471c5790e0746c6bfe4cecf20962cb",
+      "test.jsonl": "a00c3127fa2437025957049bb97760ce0e7e974bcf5a918b7621f36ab9c3fed8",
+      "train.jsonl": "a9d7a54d8cb4436d7b11cae8918a42ad4445a586a547613bfb8607d7668e3b3c"
+    },
+    "repository": "allenai/ai2_arc",
+    "revision": "210d026faf9955653af8916fad021475a3f00453"
+  },
+  "HellaSwag": {
+    "files": {
+      "data/train-00000-of-00001.parquet": "cacb12587faa63d7f723a72d61d12bfa94b140446f5a6a0a2e1c6906ab88bf02",
+      "data/validation-00000-of-00001.parquet": "899813071e1e95efafec90f856e1987d2150fa4d020fc005df6962c259f660cd",
+      "train.jsonl": "1e83437fbcdf7478ff5c27dd8a9c0c47dc4683a4b1c30fdb1bc5f22190ab6fc6",
+      "validation.jsonl": "2bc407195a57477b62ad939e34237e467aef1bd0116a5459c58900517845ebd7"
+    },
+    "repository": "Rowan/hellaswag",
+    "revision": "218ec52e09a7e7462a5400043bb9a69a41d06b76"
+  },
+  "MMLU": {
+    "files": {
+      "all/dev-00000-of-00001.parquet": "2b19bde1ed8ca6b482fb283abc90e8e0d9d228947029c0b91795d64b28b3bc3f",
+      "all/test-00000-of-00001.parquet": "74a41822ce7d3def56e1682f958469c04642a5336a5ce912fa375fdb90fb25d7",
+      "dev.jsonl": "565830d5181ea206b84a1f0f04a9ab07155a4810df8f494399d9e5f13dcaadb6",
+      "test.jsonl": "c808c0f63ddd07ec0f68739ffce3cdded3a92c50076cb9f0d9533b2bcee39ce1"
+    },
+    "repository": "cais/mmlu",
+    "revision": "c30699e8356da336a370243923dbaf21066bb9fe"
+  }
+}

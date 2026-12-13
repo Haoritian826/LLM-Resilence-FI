@@ -1,0 +1,6 @@
+{
+  "root": "/absolute/path/to/fresh/replay/v2",
+  "model": "/absolute/path/to/reproduction/assets/qwen3-8b",
+  "checkpoint": "/absolute/path/to/RTN-W8-if-needed",
+  "python": "/absolute/path/to/inference-env/bin/python"
+}

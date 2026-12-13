@@ -1,0 +1,34 @@
+{
+  "options": {
+    "model": "q8",
+    "task": "ai2_arc",
+    "format": "BF16",
+    "study": "long",
+    "group": "",
+    "schedule": "static",
+    "storage": "dpc",
+    "replicas": 4,
+    "chunks": 1,
+    "round": 3,
+    "shard": 0,
+    "shards": 1,
+    "worker": false,
+    "out": null,
+    "source": null,
+    "quant": null
+  },
+  "model": [
+    "Qwen/Qwen3-8B",
+    "b968826d9c46dd6066d109eabc6255188de91218"
+  ],
+  "gpus": 4,
+  "job": "1897487",
+  "node": "node-01",
+  "requests": 2048,
+  "runtime": "ae304972f2e5f4d4e5efed4bc46d8be9c90c1df7d12b4b57190d2315dd9a273d",
+  "chat_template_policy": "omit-llama-date-lines-v1",
+  "wall": 107.25232028029859,
+  "stage": 4.591420292854309e-07,
+  "stage_bytes": 0,
+  "gpu_hours": 0.11916924475588732
+}

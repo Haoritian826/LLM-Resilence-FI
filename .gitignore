@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+reproduction/config_v2.json
+reproduction/local/
+reproduction/assets/qwen3-8b
+reproduction/assets/w8/
+slurm-*.out
+generated/
+reproduction/report/
+reproduction/assets/datasets/hellaswag/
+reproduction/assets/datasets/mmlu/
+.venv*/

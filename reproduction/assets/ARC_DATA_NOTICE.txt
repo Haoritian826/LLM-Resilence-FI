@@ -1,0 +1,13 @@
+ARC-Challenge comes from the Allen Institute for AI (Ai2).
+Peter Clark et al., Think you have Solved Question Answering? Try ARC,
+the AI2 Reasoning Challenge (2018), https://arxiv.org/abs/1803.05457.
+
+Source snapshot:
+https://huggingface.co/datasets/allenai/ai2_arc/tree/210d026faf9955653af8916fad021475a3f00453
+License: Creative Commons Attribution-ShareAlike 4.0 International.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+The train and test split files were converted to JSON Lines by the original
+project. The panel in
+results/metadata/fault_panels.json lists 500 original ARC test row IDs.
+The dataset license applies to the derived ARC files.
